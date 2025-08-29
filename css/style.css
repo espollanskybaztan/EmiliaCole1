@@ -1,0 +1,95 @@
+body{
+    background-size: 70%;
+    background-position: top right;
+    background-repeat: no-repeat;
+    font-family: open sans;
+}
+.bodyhome{
+      background-image: url("../img/home.jpg");
+}
+.image{
+    background-image: url(../img/about.jpg);
+    height: 100%;
+}
+
+h2{
+    margin-top: 120px;
+    font-size: 50px;
+    background-color: rgba(151, 150, 150, 0.362);
+}
+h1{
+    font-size: 42px;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100px;
+    font-style: normal;
+}
+.tituloabout{
+  font-family: open sans;
+  color: darkslategrey;
+  letter-spacing: 6px;
+}
+header ul{
+    text-align: none;
+    margin-bottom: 50px;
+    color: rgba(0, 0, 0, 0);
+}
+header ul li{
+    margin: 10px 0;
+    font-size: 15px;
+    color: white;
+}
+a{
+    text-decoration: none;
+    color: grey;
+}
+p{
+    color: darkcyan;
+    font-size: 30px;
+    margin: 0%;
+    background-color: rgba(156, 156, 156, 0.19);
+}
+.color{
+    color: darkcyan;
+    font-size: 30px;
+    margin: 0%;
+    background-color: rgba(156, 156, 156, 0.19);
+
+}
+.size{
+    font-size: 20px;
+    margin: 30px;
+    background-color: rgba(156, 156, 156, 0.19);
+}
+.titular{
+  font-family: raleway;
+  color:black;
+}
+.marca{
+  font-family: open sans;
+  letter-spacing: 6px;
+  color: darkslategrey;
+}
+h4{
+  font-family: open sans;
+  color:cadetblue;  
+}
+.contacto{
+  text-decoration: none;
+  font-size: 12px;
+  background-color: white;
+  color: #666;
+}
+.contacto strong{
+  font-weight: bold;
+  color: black;
+}
+.musica{
+  color: black;
+  font-family: open sans;
+  font-size: 15px;
+  background-color: white;
+}
+.video{
+  width: 100%;
+}
